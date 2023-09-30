@@ -3,5 +3,7 @@
 * Install python on ubuntu: https://www.youtube.com/watch?v=IAco2SSuGms
 * Use python-is-python3: https://linuxpip.org/python-is-python3/
 * Pycharm(IDE): https://www.jetbrains.com/pycharm/download
+* Pycharm(Ubuntu): https://snapcraft.io/pycharm-community
+
 
 
