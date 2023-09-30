@@ -7,3 +7,6 @@
 
 
 
+## Packages
+* Selenium: https://pypi.org/project/selenium/
+* Webdriver-manager: https://pypi.org/project/webdriver-manager/
