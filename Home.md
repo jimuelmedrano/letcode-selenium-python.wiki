@@ -8,7 +8,7 @@
 
 ## Documentation
 * Create test cases using pytest: https://www.youtube.com/watch?v=uSJcAQmIOTw&list=PLhW3qG5bs-L8vvw4HUrF9o4t6npvmbHWP&index=5
-* Page Object Model Tests: https://www.youtube.com/watch?v=0kHbK5iZkN0&list=PLhW3qG5bs-L8vvw4HUrF9o4t6npvmbHWP&index=6
+* Page Object Model and Parameterize(use multiple data per test): https://www.youtube.com/watch?v=0kHbK5iZkN0&list=PLhW3qG5bs-L8vvw4HUrF9o4t6npvmbHWP&index=6
 
 
 
