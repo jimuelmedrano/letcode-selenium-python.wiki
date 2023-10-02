@@ -4,6 +4,11 @@
 * Use python-is-python3: https://linuxpip.org/python-is-python3/
 * Pycharm(IDE): https://www.jetbrains.com/pycharm/download
 * Pycharm(Ubuntu): https://snapcraft.io/pycharm-community
+* Pytest: https://www.youtube.com/watch?v=zlu4BlX3rbk&list=PLhW3qG5bs-L8vvw4HUrF9o4t6npvmbHWP&index=4
+
+## Documentation
+* Create test cases using pytest: https://www.youtube.com/watch?v=uSJcAQmIOTw&list=PLhW3qG5bs-L8vvw4HUrF9o4t6npvmbHWP&index=5
+* Page Object Model Tests: https://www.youtube.com/watch?v=0kHbK5iZkN0&list=PLhW3qG5bs-L8vvw4HUrF9o4t6npvmbHWP&index=6
 
 
 
