@@ -5,6 +5,7 @@
 * Pycharm(IDE): https://www.jetbrains.com/pycharm/download
 * Pycharm(Ubuntu): https://snapcraft.io/pycharm-community
 * Pytest: https://www.youtube.com/watch?v=zlu4BlX3rbk&list=PLhW3qG5bs-L8vvw4HUrF9o4t6npvmbHWP&index=4
+* Python Dotenv: https://www.youtube.com/watch?v=J6MX3wGsSSc
 
 ## Documentation
 * Create test cases using pytest: https://www.youtube.com/watch?v=uSJcAQmIOTw&list=PLhW3qG5bs-L8vvw4HUrF9o4t6npvmbHWP&index=5
