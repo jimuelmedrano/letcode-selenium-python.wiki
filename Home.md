@@ -10,7 +10,9 @@
 ## Documentation
 * Create test cases using pytest: https://www.youtube.com/watch?v=uSJcAQmIOTw&list=PLhW3qG5bs-L8vvw4HUrF9o4t6npvmbHWP&index=5
 * Page Object Model and Parameterize(use multiple data per test): https://www.youtube.com/watch?v=0kHbK5iZkN0&list=PLhW3qG5bs-L8vvw4HUrF9o4t6npvmbHWP&index=6
+* Input Text: https://www.geeksforgeeks.org/send_keys-element-method-selenium-python/
 * Get value: https://pythonexamples.org/python-selenium-get-value-in-input-text-field/
+* Check if element is disabled: https://pythonexamples.org/python-selenium-check-if-element-is-enabled/
 
 
 ## Packages
