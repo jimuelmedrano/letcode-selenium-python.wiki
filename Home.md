@@ -16,3 +16,5 @@
 ## Packages
 * Selenium: https://pypi.org/project/selenium/
 * Webdriver-manager: https://pypi.org/project/webdriver-manager/
+* Pytest: https://pypi.org/project/pytest/
+* Python Dotenv: https://pypi.org/project/python-dotenv/
