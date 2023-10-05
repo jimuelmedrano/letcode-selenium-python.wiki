@@ -14,6 +14,7 @@
 * Input Text: https://www.geeksforgeeks.org/send_keys-element-method-selenium-python/
 * Get value: https://pythonexamples.org/python-selenium-get-value-in-input-text-field/
 * Check if element is disabled: https://pythonexamples.org/python-selenium-check-if-element-is-enabled/
+* Pytest Fixtures: https://docs.pytest.org/en/6.2.x/fixture.html
 
 
 ## Packages
