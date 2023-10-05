@@ -18,6 +18,9 @@
 * Get Location and Size: https://www.tutorialspoint.com/how-to-get-coordinates-or-dimensions-of-element-with-selenium-python
 * Get CSS Value: https://www.geeksforgeeks.org/value_of_css_property-element-method-selenium-python/
 
+## Error Fixes
+* TypeError: https://bobbyhadz.com/blog/python-typeerror-can-only-concatenate-str-not-int-to-str#typeerror-can-only-concatenate-str-not-dict-to-str
+
 
 ## Packages
 * Selenium: https://pypi.org/project/selenium/
