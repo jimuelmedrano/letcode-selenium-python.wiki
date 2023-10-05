@@ -16,6 +16,7 @@
 * Get value: https://pythonexamples.org/python-selenium-get-value-in-input-text-field/
 * Check if element is disabled: https://pythonexamples.org/python-selenium-check-if-element-is-enabled/
 * Get Location and Size: https://www.tutorialspoint.com/how-to-get-coordinates-or-dimensions-of-element-with-selenium-python
+* Get CSS Value: https://www.geeksforgeeks.org/value_of_css_property-element-method-selenium-python/
 
 
 ## Packages
