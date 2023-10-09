@@ -17,7 +17,7 @@
 * Check if element is disabled: https://pythonexamples.org/python-selenium-check-if-element-is-enabled/
 * Get Location and Size: https://www.tutorialspoint.com/how-to-get-coordinates-or-dimensions-of-element-with-selenium-python
 * Get CSS Value: https://www.geeksforgeeks.org/value_of_css_property-element-method-selenium-python/
-* Select: https://www.browserstack.com/guide/python-selenium-select-dropdown#:~:text=Selenium%20WebDriver%20provides%20a%20class,the%20Select%20class%20from%20it.&text=By%20doing%20this%20you%20can,select%20tag%20within%20Select().
+* Select: https://www.browserstack.com/guide/python-selenium-select-dropdown
 * Python List: https://www.w3schools.com/python/python_lists.asp
 
 ## Error Fixes
