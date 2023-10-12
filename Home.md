@@ -7,6 +7,7 @@
 * Pytest: https://www.youtube.com/watch?v=zlu4BlX3rbk&list=PLhW3qG5bs-L8vvw4HUrF9o4t6npvmbHWP&index=4
 * Python Dotenv: https://www.youtube.com/watch?v=J6MX3wGsSSc
 * Pytest Fixtures Driver Setup Sample: https://github.com/buore/selenium_python_tutorial/blob/main/conftest.py
+* Frame: https://www.geeksforgeeks.org/how-to-handle-frames-iframes-in-selenium-with-python/
 
 ## Documentation
 * Create test cases using pytest: https://www.youtube.com/watch?v=uSJcAQmIOTw&list=PLhW3qG5bs-L8vvw4HUrF9o4t6npvmbHWP&index=5
