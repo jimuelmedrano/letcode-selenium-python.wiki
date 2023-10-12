@@ -19,6 +19,7 @@
 * Get CSS Value: https://www.geeksforgeeks.org/value_of_css_property-element-method-selenium-python/
 * Select: https://www.browserstack.com/guide/python-selenium-select-dropdown
 * Python List: https://www.w3schools.com/python/python_lists.asp
+* Alert: https://www.techbeamers.com/handle-alert-popup-selenium-python/
 
 ## Error Fixes
 * TypeError: https://bobbyhadz.com/blog/python-typeerror-can-only-concatenate-str-not-int-to-str#typeerror-can-only-concatenate-str-not-dict-to-str
