@@ -20,6 +20,7 @@
 * Select: https://www.browserstack.com/guide/python-selenium-select-dropdown
 * Python List: https://www.w3schools.com/python/python_lists.asp
 * Alert: https://www.techbeamers.com/handle-alert-popup-selenium-python/
+* Assert: https://www.geeksforgeeks.org/python-assert-keyword/
 
 ## Error Fixes
 * TypeError: https://bobbyhadz.com/blog/python-typeerror-can-only-concatenate-str-not-int-to-str#typeerror-can-only-concatenate-str-not-dict-to-str
