@@ -7,7 +7,7 @@
 * Pytest: https://www.youtube.com/watch?v=zlu4BlX3rbk&list=PLhW3qG5bs-L8vvw4HUrF9o4t6npvmbHWP&index=4
 * Python Dotenv: https://www.youtube.com/watch?v=J6MX3wGsSSc
 * Pytest Fixtures Driver Setup Sample: https://github.com/buore/selenium_python_tutorial/blob/main/conftest.py
-* Frame: https://www.geeksforgeeks.org/how-to-handle-frames-iframes-in-selenium-with-python/
+
 
 ## Documentation
 * Create test cases using pytest: https://www.youtube.com/watch?v=uSJcAQmIOTw&list=PLhW3qG5bs-L8vvw4HUrF9o4t6npvmbHWP&index=5
@@ -22,6 +22,8 @@
 * Python List: https://www.w3schools.com/python/python_lists.asp
 * Alert: https://www.techbeamers.com/handle-alert-popup-selenium-python/
 * Assert: https://www.geeksforgeeks.org/python-assert-keyword/
+* Scroll: https://stackoverflow.com/questions/41744368/scrolling-to-element-using-webdriver
+* Frame: https://www.geeksforgeeks.org/how-to-handle-frames-iframes-in-selenium-with-python/
 
 ## Error Fixes
 * TypeError: https://bobbyhadz.com/blog/python-typeerror-can-only-concatenate-str-not-int-to-str#typeerror-can-only-concatenate-str-not-dict-to-str
