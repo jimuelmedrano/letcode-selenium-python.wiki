@@ -25,6 +25,7 @@
 * Scroll: https://stackoverflow.com/questions/41744368/scrolling-to-element-using-webdriver
 * Frame: https://www.geeksforgeeks.org/how-to-handle-frames-iframes-in-selenium-with-python/
 * Window: https://www.selenium.dev/documentation/webdriver/interactions/windows/
+* Drag and drop: https://www.lambdatest.com/blog/drag-and-drop-in-selenium-python/
 
 ## Error Fixes
 * TypeError: https://bobbyhadz.com/blog/python-typeerror-can-only-concatenate-str-not-int-to-str#typeerror-can-only-concatenate-str-not-dict-to-str
